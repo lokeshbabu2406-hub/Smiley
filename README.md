@@ -1,4 +1,4 @@
-# Ex07 Smiley Drawing using HTML5 Canvas
+# Ex07 Smiley Drawing using HTML Canvas
 ## Date:
 ## AIM:
 To design a web application to draw a smiley face using HTML5 Canvas and JavaScript.
